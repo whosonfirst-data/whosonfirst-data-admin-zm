@@ -28,62 +28,20 @@
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":6.6,
-    "name:afr_x_preferred":[
-        "Noordelike Provinsie"
-    ],
     "name:ara_x_preferred":[
         "\u0627\u0644\u0645\u062d\u0627\u0641\u0638\u0629 \u0627\u0644\u0634\u0645\u0627\u0644\u064a\u0629\u060c \u0632\u0627\u0645\u0628\u064a\u0627"
-    ],
-    "name:ara_x_variant":[
-        "\u0627\u0644\u0645\u062d\u0627\u0641\u0638\u0629 \u0627\u0644\u0634\u0645\u0627\u0644\u064a\u0629"
-    ],
-    "name:bel_x_preferred":[
-        "\u041f\u0430\u045e\u043d\u043e\u0447\u043d\u0430\u044f \u043f\u0440\u0430\u0432\u0456\u043d\u0446\u044b\u044f"
     ],
     "name:ben_x_preferred":[
         "\u09a8\u09b0\u09cd\u09a6\u09be\u09a8 \u09aa\u09cd\u09b0\u09a6\u09c7\u09b6"
     ],
-    "name:bul_x_preferred":[
-        "\u0421\u0435\u0432\u0435\u0440\u043d\u0430 \u043f\u0440\u043e\u0432\u0438\u043d\u0446\u0438\u044f"
-    ],
-    "name:ceb_x_preferred":[
-        "Northern Province"
-    ],
-    "name:dan_x_preferred":[
-        "Northern Province"
-    ],
-    "name:deu_x_preferred":[
-        "Nordprovinz"
-    ],
-    "name:ell_x_preferred":[
-        "\u0392\u03cc\u03c1\u03b5\u03b9\u03b1 \u0395\u03c0\u03b1\u03c1\u03c7\u03af\u03b1"
-    ],
     "name:eng_x_preferred":[
-        "Northern"
-    ],
-    "name:eng_x_variant":[
-        "Northern Province"
-    ],
-    "name:epo_x_preferred":[
-        "Norda Provinco"
+        "Muchinga"
     ],
     "name:fin_x_preferred":[
         "Pohjoinen l\u00e4\u00e4ni"
     ],
-    "name:fra_x_preferred":[
-        "Province Septentrionale"
-    ],
-    "name:frr_x_preferred":[
-        "Northern"
-    ],
-    "name:guj_x_preferred":[
-        "\u0aa8\u0acb\u0ab0\u0acd\u0aa7\u0aa8 \u0aaa\u0acd\u0ab0\u0abe\u0a82\u0aa4"
-    ],
     "name:heb_x_preferred":[
         "\u05e8\u05db\u05e1 \u05de\u05d5\u05e6'\u05d9\u05e0\u05d2\u05d4"
-    ],
-    "name:hin_x_preferred":[
-        "\u0909\u0924\u094d\u0924\u0930\u0940 \u092a\u094d\u0930\u093e\u0902\u0924"
     ],
     "name:hun_x_preferred":[
         "Muchinga"
@@ -91,92 +49,11 @@
     "name:ind_x_preferred":[
         "Provinsi Utara"
     ],
-    "name:ita_x_preferred":[
-        "provincia Settentrionale"
-    ],
-    "name:jpn_x_preferred":[
-        "\u5317\u90e8\u5dde"
-    ],
-    "name:kan_x_preferred":[
-        "\u0c89\u0ca4\u0ccd\u0ca4\u0cb0 \u0caa\u0ccd\u0cb0\u0cbe\u0c82\u0ca4\u0ccd\u0caf"
-    ],
-    "name:kat_x_preferred":[
-        "\u10e9\u10e0\u10d3\u10d8\u10da\u10dd\u10d4\u10d7\u10d8\u10e1 \u10de\u10e0\u10dd\u10d5\u10d8\u10dc\u10ea\u10d8\u10d0"
-    ],
     "name:kor_x_preferred":[
         "\ubd81\ubd80 \uc8fc"
     ],
-    "name:kor_x_variant":[
-        "\ubd81\ubd80\uc8fc"
-    ],
-    "name:lav_x_preferred":[
-        "Zieme\u013cu province"
-    ],
-    "name:lit_x_preferred":[
-        "\u0160iaur\u0117s provincija"
-    ],
-    "name:mar_x_preferred":[
-        "\u0909\u0924\u094d\u0924\u0930 \u092a\u094d\u0930\u093e\u0902\u0924"
-    ],
-    "name:mrj_x_preferred":[
-        "\u0419\u044b\u0434\u0432\u0435\u043b \u043f\u0440\u043e\u0432\u0438\u043d\u0446\u0438"
-    ],
-    "name:msa_x_preferred":[
-        "Northern Province"
-    ],
-    "name:nld_x_preferred":[
-        "Northern"
-    ],
-    "name:nob_x_preferred":[
-        "Northern"
-    ],
-    "name:pol_x_preferred":[
-        "Prowincja P\u00f3\u0142nocna"
-    ],
-    "name:por_x_preferred":[
-        "Prov\u00edncia do Norte"
-    ],
-    "name:ron_x_preferred":[
-        "Provincia de Nord"
-    ],
-    "name:rus_x_preferred":[
-        "\u0421\u0435\u0432\u0435\u0440\u043d\u0430\u044f \u043f\u0440\u043e\u0432\u0438\u043d\u0446\u0438\u044f"
-    ],
-    "name:sin_x_preferred":[
-        "\u0d8b\u0dad\u0dd4\u0dbb\u0dd4 \u0db4\u0dc5\u0dcf\u0dad"
-    ],
-    "name:spa_x_preferred":[
-        "Provincia del Norte"
-    ],
-    "name:swa_x_preferred":[
-        "Mkoa wa Kaskazini"
-    ],
-    "name:swe_x_preferred":[
-        "Northern"
-    ],
-    "name:tam_x_preferred":[
-        "\u0bb5\u0b9f\u0b95\u0bcd\u0b95\u0bc1 \u0bae\u0bbe\u0b95\u0bbe\u0ba3\u0bae\u0bcd"
-    ],
-    "name:tel_x_preferred":[
-        "\u0c09\u0c24\u0c4d\u0c24\u0c30 \u0c2a\u0c4d\u0c30\u0c3e\u0c35\u0c3f\u0c28\u0c4d\u0c38\u0c4d"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e08\u0e31\u0e07\u0e2b\u0e27\u0e31\u0e14\u0e19\u0e2d\u0e23\u0e4c\u0e17 \u0e40\u0e17\u0e34\u0e23\u0e4c\u0e19"
-    ],
-    "name:tur_x_preferred":[
-        "Kuzey B\u00f6lgesi"
-    ],
-    "name:ukr_x_preferred":[
-        "\u041f\u0456\u0432\u043d\u0456\u0447\u043d\u0430 \u043f\u0440\u043e\u0432\u0456\u043d\u0446\u0456\u044f"
-    ],
-    "name:urd_x_preferred":[
-        "\u0634\u0645\u0627\u0644\u06cc \u0635\u0648\u0628\u06c1\u060c \u0632\u06cc\u0645\u0628\u06cc\u0627"
-    ],
     "name:urd_x_variant":[
         "\u0634\u0645\u0627\u0644\u06cc \u0635\u0648\u0628\u06c1"
-    ],
-    "name:vie_x_preferred":[
-        "T\u1ec9nh Ph\u00eda B\u1eafc"
     ],
     "name:zho_x_preferred":[
         "\u5317\u65b9\u7701"
@@ -218,14 +95,14 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fips:code":"ZA10",
-        "gn:id":900601,
+        "gn:id":11154503,
         "gp:id":2347807,
         "hasc:id":"ZM.MU",
         "iso:code":"ZM-10",
         "iso:id":"ZM-10",
         "qs_pg:id":424152,
         "unlc:id":"ZM-10",
-        "wd:id":"Q778738",
+        "wd:id":"Q6714242",
         "wk:page":"Northern Province, Zambia"
     },
     "wof:concordances_official":"iso:code",
@@ -248,7 +125,7 @@
     "wof:lang_x_spoken":[
         "eng"
     ],
-    "wof:lastmodified":1695884919,
+    "wof:lastmodified":1796118347,
     "wof:name":"Muchinga",
     "wof:parent_id":85632559,
     "wof:placetype":"region",
